@@ -5,7 +5,7 @@ then write it back to the files.
 
 ## Prerequisites
 
-- `go get github.com/ungerik/go-astvisit`
+- `go get unger.software/go-astvisit`
 - A clean git working tree. Writes are all-or-nothing per package, not per
   run, so `git diff` and `git checkout .` are your undo
   ([details](explanation-file-selection-writes.md#trade-offs)).
@@ -49,7 +49,7 @@ excluded by an `ignore` directive in `go.mod`.
    	"io"
    	"os"
 
-   	"github.com/ungerik/go-astvisit"
+   	"unger.software/go-astvisit"
    )
 
    func replaceDateLayout(fset *token.FileSet, pkg *ast.Package, astFile *ast.File, filePath string, verboseOut io.Writer) (astvisit.NodeReplacements, astvisit.Imports, error) {
@@ -364,11 +364,11 @@ to rewrite it.
 
 ## Related
 
-- Reference: [`RewriteWithReplacements`](https://pkg.go.dev/github.com/ungerik/go-astvisit#RewriteWithReplacements),
-  [`Rewrite`](https://pkg.go.dev/github.com/ungerik/go-astvisit#Rewrite),
-  [`RewritePackages`](https://pkg.go.dev/github.com/ungerik/go-astvisit#RewritePackages),
-  [`NodeReplacements`](https://pkg.go.dev/github.com/ungerik/go-astvisit#NodeReplacements),
-  [`FormatSource`](https://pkg.go.dev/github.com/ungerik/go-astvisit#FormatSource)
+- Reference: [`RewriteWithReplacements`](https://pkg.go.dev/unger.software/go-astvisit#RewriteWithReplacements),
+  [`Rewrite`](https://pkg.go.dev/unger.software/go-astvisit#Rewrite),
+  [`RewritePackages`](https://pkg.go.dev/unger.software/go-astvisit#RewritePackages),
+  [`NodeReplacements`](https://pkg.go.dev/unger.software/go-astvisit#NodeReplacements),
+  [`FormatSource`](https://pkg.go.dev/unger.software/go-astvisit#FormatSource)
 - [How to check in CI that no file needs rewriting](howto-check-generated-code-in-ci.md)
 - [Why NodeReplacements edits source text instead of reprinting the AST](explanation-text-replacements.md)
 - [How the Rewrite functions choose files and when they write](explanation-file-selection-writes.md)

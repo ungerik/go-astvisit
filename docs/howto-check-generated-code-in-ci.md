@@ -59,7 +59,7 @@ The check runs wherever `go test ./...` runs, without any CI configuration.
    	"strings"
    	"testing"
 
-   	"github.com/ungerik/go-astvisit"
+   	"unger.software/go-astvisit"
    )
 
    // Fails if a file of the module still contains time.Now().Sub(t),
@@ -180,7 +180,7 @@ difference.
 
 ## Related
 
-- [`RewriteDryRun` reference](https://pkg.go.dev/github.com/ungerik/go-astvisit#RewriteDryRun),
+- [`RewriteDryRun` reference](https://pkg.go.dev/unger.software/go-astvisit#RewriteDryRun),
   including a runnable example with the tutorial's codemod
 - [How to rewrite Go source files](howto-rewrite-source-files.md)
 - [Tutorial: write your first codemod](tutorial-write-a-codemod.md)

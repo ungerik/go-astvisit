@@ -7,7 +7,7 @@ parsed AST only to find byte ranges, then splices new text into the original
 source bytes. Everything outside the replaced ranges is copied unchanged.
 
 This page explains that design and what it costs. For the API itself see the
-[godoc](https://pkg.go.dev/github.com/ungerik/go-astvisit#NodeReplacements).
+[godoc](https://pkg.go.dev/unger.software/go-astvisit#NodeReplacements).
 For the task-level guide see
 [How to rewrite Go source files](howto-rewrite-source-files.md).
 

@@ -189,7 +189,7 @@ func TestLocatePackages_Std(t *testing.T) {
 		"fmt":                                 true,
 		"net/http":                            true,
 		"github.com/stretchr/testify/require": false,
-		"github.com/ungerik/go-astvisit":      false,
+		"unger.software/go-astvisit":          false,
 	}
 	var importPaths []string
 	for importPath := range wantStd {

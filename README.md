@@ -1,5 +1,13 @@
 # go-astvisit
 
+> [!IMPORTANT]
+> **New import path: `unger.software/go-astvisit`**.
+> Earlier commits are `github.com/ungerik/go-astvisit`. The code stays in this GitHub repository;
+> replace the old path in your imports and `go.mod`.
+> If `go get` or `go mod tidy` fails with
+> `module declares its path as: unger.software/go-astvisit but was required as: github.com/ungerik/go-astvisit`,
+> your code still uses the old path: switch it to `unger.software/go-astvisit`.
+
 A type-safe visitor pattern implementation for traversing and modifying Go Abstract Syntax Trees (AST) with minimal reflection.
 
 ## Features
@@ -14,7 +22,7 @@ A type-safe visitor pattern implementation for traversing and modifying Go Abstr
 ## Installation
 
 ```bash
-go get github.com/ungerik/go-astvisit
+go get unger.software/go-astvisit
 ```
 
 ## Documentation
@@ -27,7 +35,7 @@ go get github.com/ungerik/go-astvisit
 - Explanation:
   [why NodeReplacements edits source text](docs/explanation-text-replacements.md),
   [how the Rewrite functions choose files and when they write](docs/explanation-file-selection-writes.md)
-- API reference: [pkg.go.dev](https://pkg.go.dev/github.com/ungerik/go-astvisit)
+- API reference: [pkg.go.dev](https://pkg.go.dev/unger.software/go-astvisit)
 
 All pages are listed in [docs/README.md](docs/README.md).
 
@@ -44,7 +52,7 @@ import (
     "go/parser"
     "go/token"
 
-    "github.com/ungerik/go-astvisit"
+    "unger.software/go-astvisit"
 )
 
 // Define a visitor that finds all function declarations
