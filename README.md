@@ -1,5 +1,10 @@
 # go-astvisit
 
+> [!IMPORTANT]
+> **New import path: `unger.software/go-astvisit`**.
+> Earlier commits are `github.com/ungerik/go-astvisit`. The code stays in this GitHub repository;
+> replace the old path in your imports and `go.mod`.
+
 A type-safe visitor pattern implementation for traversing and modifying Go Abstract Syntax Trees (AST) with minimal reflection.
 
 ## Features
