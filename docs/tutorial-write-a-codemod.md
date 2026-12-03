@@ -78,7 +78,7 @@ Create the tool as a second module next to the demo:
 mkdir -p ~/sincefix-tutorial/sincefix
 cd ~/sincefix-tutorial/sincefix
 go mod init example.com/sincefix
-go get github.com/ungerik/go-astvisit@latest
+go get unger.software/go-astvisit@latest
 ```
 
 Create `main.go`:
@@ -93,7 +93,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/ungerik/go-astvisit"
+	"unger.software/go-astvisit"
 )
 
 // sinceVisitor finds calls of the form time.Now().Sub(t)
@@ -171,7 +171,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/ungerik/go-astvisit"
+	"unger.software/go-astvisit"
 )
 
 // sinceVisitor finds calls of the form time.Now().Sub(t)
@@ -351,7 +351,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/ungerik/go-astvisit"
+	"unger.software/go-astvisit"
 )
 
 // sinceVisitor finds calls of the form time.Now().Sub(t)
@@ -482,4 +482,4 @@ Where to go next:
   replace, delete and insert nodes in memory.
 - [How the Rewrite functions choose files and when they write](explanation-file-selection-writes.md):
   why `testdata` and test files were never touched.
-- API reference on [pkg.go.dev](https://pkg.go.dev/github.com/ungerik/go-astvisit).
+- API reference on [pkg.go.dev](https://pkg.go.dev/unger.software/go-astvisit).

@@ -11,7 +11,7 @@ files and want to keep their comments and layout exactly, use
 
 ## Prerequisites
 
-- `go get github.com/ungerik/go-astvisit`
+- `go get unger.software/go-astvisit`
 - A parsed file. Parse with `parser.ParseComments` so comments survive printing:
 
   ```go
@@ -168,7 +168,7 @@ import (
 	"go/token"
 	"os"
 
-	"github.com/ungerik/go-astvisit"
+	"unger.software/go-astvisit"
 )
 
 const src = `package p
@@ -315,8 +315,8 @@ in files where comments matter.
 
 ## Related
 
-- [`Cursor` reference](https://pkg.go.dev/github.com/ungerik/go-astvisit#Cursor)
-  and [`Visit` reference](https://pkg.go.dev/github.com/ungerik/go-astvisit#Visit)
+- [`Cursor` reference](https://pkg.go.dev/unger.software/go-astvisit#Cursor)
+  and [`Visit` reference](https://pkg.go.dev/unger.software/go-astvisit#Visit)
 - [How to rewrite Go source files](howto-rewrite-source-files.md)
 - [Why NodeReplacements edits source text instead of reprinting the AST](explanation-text-replacements.md)
 - [Tutorial: write your first codemod](tutorial-write-a-codemod.md)

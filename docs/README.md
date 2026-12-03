@@ -1,7 +1,7 @@
 # go-astvisit documentation
 
 The API reference is the godoc on
-[pkg.go.dev](https://pkg.go.dev/github.com/ungerik/go-astvisit). These pages
+[pkg.go.dev](https://pkg.go.dev/unger.software/go-astvisit). These pages
 cover what godoc doesn't: how to get started, how to do common tasks, and why
 the library works the way it does.
 
@@ -32,5 +32,5 @@ the library works the way it does.
 
 ## Reference
 
-- [pkg.go.dev/github.com/ungerik/go-astvisit](https://pkg.go.dev/github.com/ungerik/go-astvisit),
-  or `go doc -all github.com/ungerik/go-astvisit` locally.
+- [pkg.go.dev/unger.software/go-astvisit](https://pkg.go.dev/unger.software/go-astvisit),
+  or `go doc -all unger.software/go-astvisit` locally.

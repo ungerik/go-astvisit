@@ -1,4 +1,4 @@
-module github.com/ungerik/go-astvisit
+module unger.software/go-astvisit
 
 go 1.26.0
 

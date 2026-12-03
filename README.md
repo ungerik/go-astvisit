@@ -14,7 +14,7 @@ A type-safe visitor pattern implementation for traversing and modifying Go Abstr
 ## Installation
 
 ```bash
-go get github.com/ungerik/go-astvisit
+go get unger.software/go-astvisit
 ```
 
 ## Documentation
@@ -27,7 +27,7 @@ go get github.com/ungerik/go-astvisit
 - Explanation:
   [why NodeReplacements edits source text](docs/explanation-text-replacements.md),
   [how the Rewrite functions choose files and when they write](docs/explanation-file-selection-writes.md)
-- API reference: [pkg.go.dev](https://pkg.go.dev/github.com/ungerik/go-astvisit)
+- API reference: [pkg.go.dev](https://pkg.go.dev/unger.software/go-astvisit)
 
 All pages are listed in [docs/README.md](docs/README.md).
 
@@ -44,7 +44,7 @@ import (
     "go/parser"
     "go/token"
 
-    "github.com/ungerik/go-astvisit"
+    "unger.software/go-astvisit"
 )
 
 // Define a visitor that finds all function declarations
